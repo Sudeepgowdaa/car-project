@@ -1,0 +1,18 @@
+source $TELENV
+
+### User Preferences section
+### This section is computer generated.
+### Please do not modify to the end of the file.
+### Place your hand edits above this section.
+###
+set hide_unified_filter_dialog
+set ads_sdart = GERBER
+set parampath = D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/CHANNEL_BOARD/LIB
+set steppath = D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/CAN_LIN_MCU/LIB
+set psmpath = D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/CHANNEL_BOARD/LIB
+set step_facet_path = D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/CAN_LIN_MCU/LIB
+set padpath = D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/CHANNEL_BOARD/LIB
+set step_mapping_path = D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/CAN_LIN_MCU/LIB
+set no_dragpopup
+set showelement_highspeed
+set showmeasure_altunits = millimeters

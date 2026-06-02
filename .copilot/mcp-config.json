@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "copilotbrowser-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "tools": [
+        "*"
+      ],
+      "args": [
+        "c:\\Users\\Dell\\.vscode\\extensions\\darbotlabs.copilotbrowser-vscode-2.0.1\\server\\copilotbrowser\\cli.js",
+        "--browser",
+        "msedge",
+        "--isolated",
+        "--caps",
+        "vision"
+      ],
+      "env": {}
+    }
+  }
+}

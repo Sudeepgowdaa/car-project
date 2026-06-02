@@ -1,0 +1,20 @@
+Licenses in Use Report
+
+--------------------------------------------------------------------
+Consumers of license:  "OrCAD_PCB_Designer"
+    Server:      5280@TC
+    Available:   1
+    In use:      1
+
+ USER                 SYSTEM               USED  STATUS
+ Dell                 TC                     1   Checked out
+
+--------------------------------------------------------------------
+Consumers of license:  "OrCAD_PCB_Editor"
+    Server:      5280@TC
+    Available:   1
+    In use:      1
+
+ USER                 SYSTEM               USED  STATUS
+ Dell                 TC                     1   Checked out
+

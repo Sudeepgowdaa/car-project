@@ -1,0 +1,17 @@
+\t (00:00:48) allegro 22.1 S003 Windows SPB 64-bit Edition
+\t (00:00:48)     Journal start - Mon Dec 22 15:46:02 2025
+\t (00:00:48)         Host=TC User=Dell Pid=8132 CPUs=4
+\t (00:00:48) CmdLine= D:\Cadence\SPB_22.1\tools\bin\allegro.exe
+\t (00:00:48) 
+   (00:00:48) Loading axlcore.cxt 
+\t (00:00:49) Starting new design...
+\i (00:00:50) trapsize 116667
+\i (00:00:50) placementedit 
+\i (00:01:11) open 
+\i (00:01:46) fillin "D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/DC-DC_CONVERTER/PCB/11112025/DC-DC_CONVERTOR_03.brd"
+\i (00:01:46) cd "D:/A3T/EMPLOYEES/BHARATH/DESIGNS/BREAKOUT_BOARDS/DC-DC_CONVERTER/PCB/11112025"
+\i (00:01:46) trapsize 656
+\i (00:01:46) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged unnamed
+\t (00:01:46) Opening existing design...
+\i (00:01:47) trapsize 302630
+\t (00:01:47)     Journal end - Mon Dec 22 15:47:01 2025

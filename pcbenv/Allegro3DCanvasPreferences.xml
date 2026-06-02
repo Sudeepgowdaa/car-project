@@ -1,0 +1,151 @@
+<!DOCTYPE Allegro3DCanvasPreferences>
+<Allegro3DCanvasPreferences>
+ <Messages>
+  <SilentMode SilentMode="false"/>
+ </Messages>
+ <Interactive>
+  <InteractiveMode InteractiveMode="true"/>
+  <InteractiveUpdateMaskLayers InteractiveUpdateMaskLayers="true"/>
+ </Interactive>
+ <ColorThemes>
+  <DesignColorsTheme>
+   <outer green="0" blue="0" red="0" alpha="255"/>
+   <inner green="0" blue="0" red="0" alpha="255"/>
+   <dielectric green="255" blue="255" red="255" alpha="255"/>
+   <plating green="121" blue="86" red="184" alpha="255"/>
+   <soldermask green="0" blue="0" red="0" alpha="166"/>
+   <silkscreen green="0" blue="0" red="0" alpha="255"/>
+   <coverlay green="0" blue="0" red="0" alpha="255"/>
+   <background green="195" blue="195" red="195" alpha="255"/>
+   <symbols green="68" blue="68" red="68" alpha="255"/>
+   <wires green="175" blue="55" red="212" alpha="255"/>
+  </DesignColorsTheme>
+  <FixedThemes>
+   <Black>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="0" blue="0" red="0" alpha="166"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Black>
+   <Blue>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="93" blue="171" red="37" alpha="166"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Blue>
+   <Dark_green>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="89" blue="36" red="26" alpha="178"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Dark_green>
+   <Green>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="216" blue="87" red="64" alpha="166"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Green>
+   <Purple>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="0" blue="255" red="170" alpha="166"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Purple>
+   <Red>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="11" blue="31" red="207" alpha="166"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Red>
+   <White>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="255" blue="255" red="255" alpha="166"/>
+    <silkscreen green="0" blue="0" red="0" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </White>
+   <Yellow>
+    <outer green="115" blue="51" red="184" alpha="255"/>
+    <inner green="115" blue="51" red="184" alpha="255"/>
+    <dielectric green="255" blue="215" red="253" alpha="255"/>
+    <plating green="189" blue="52" red="234" alpha="255"/>
+    <soldermask green="170" blue="0" red="255" alpha="166"/>
+    <silkscreen green="255" blue="255" red="255" alpha="255"/>
+    <coverlay green="149" blue="66" red="243" alpha="255"/>
+    <background green="195" blue="195" red="195" alpha="255"/>
+    <symbols green="68" blue="68" red="68" alpha="255"/>
+    <wires green="175" blue="55" red="212" alpha="255"/>
+   </Yellow>
+  </FixedThemes>
+  <CustomThemes/>
+  <ActiveTheme ActiveTheme="Dark_green"/>
+ </ColorThemes>
+ <HighlightPreferences>
+  <HighlightMode highlightMode="SELECT"/>
+  <Intensity dimIntensity="50"/>
+  <selectionColor green="0" blue="0" red="191" alpha="255"/>
+  <collisionColor green="153" blue="0" red="255" alpha="255"/>
+ </HighlightPreferences>
+ <Shading>
+  <AmbientOcclusion Intensity="1.2" State="1"/>
+  <SimpleShadows State="1" Opacity="0.6" Blur="5"/>
+ </Shading>
+ <SymbolReference>
+  <SymbolReferenceMode SymbolReferenceMode="Step_Then_Placement"/>
+ </SymbolReference>
+ <SymbolShapeChoice>
+  <SymbolShapeChoiceValue SymbolShapeChoiceValue="Placement"/>
+ </SymbolShapeChoice>
+ <SymbolTransparency>
+  <SymbolTransparencyValue SymbolTransparencyValue="100"/>
+ </SymbolTransparency>
+ <Z0Position>
+  <Z0Layer Layer="TOP Conductor"/>
+  <Z0LayerPosition LayerPosition="UPPER"/>
+  <XYZAxis InFront="true" Show="false"/>
+ </Z0Position>
+ <Projection>
+  <ProjectionMode ProjectionMode="Perspective"/>
+ </Projection>
+</Allegro3DCanvasPreferences>

@@ -1,0 +1,17 @@
+\t (00:00:03) allegro 22.1 S003 Windows SPB 64-bit Edition
+\t (00:00:03)     Journal start - Tue Dec 23 12:20:29 2025
+\t (00:00:03)         Host=TC User=Dell Pid=14068 CPUs=4
+\t (00:00:03) CmdLine= D:\Cadence\SPB_22.1\tools\bin\allegro.exe
+\t (00:00:03) 
+   (00:00:03) Loading axlcore.cxt 
+\t (00:00:06) Starting new design...
+\i (00:00:06) trapsize 116667
+\i (00:00:07) placementedit 
+\i (00:00:09) open 
+\i (00:00:26) fillin "D:/A3T/EMPLOYEES/BHARATH/DESIGNS/AFAB- Driver/PCB/AFAB- Driver_updated_final1.brd"
+\i (00:00:26) cd "D:/A3T/EMPLOYEES/BHARATH/DESIGNS/AFAB- Driver/PCB"
+\i (00:00:26) trapsize 656
+\i (00:00:26) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged unnamed
+\t (00:00:26) Opening existing design...
+\i (00:00:26) trapsize 31585
+\t (00:00:26)     Journal end - Tue Dec 23 12:20:52 2025

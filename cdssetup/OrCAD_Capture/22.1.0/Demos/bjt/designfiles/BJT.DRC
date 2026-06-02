@@ -1,0 +1,171 @@
+Date and Time : 06/30/25 15:43:20
+
+--------------------------------------------------
+Checking Schematic: Amplifier
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+
+--------------------------------------------------
+Checking Schematic: switch
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+
+--------------------------------------------------
+Checking Schematic: commonemitter
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+
+--------------------------------------------------
+Checking Schematic: Emitterfollower
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+
+--------------------------------------------------
+Checking Schematic: commonbase
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+
+Checking Physical Rules 
+
+
+Checking Pins and Pin Connections
+
+--------------------------------------------------
+Checking Schematic: Amplifier
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+
+Report for Duplicate References
+
+--------------------------------------------------
+Checking Schematic: switch
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+
+Report for Duplicate References
+
+--------------------------------------------------
+Checking Schematic: commonemitter
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+ERROR(ORCAP-1621): This reference has already been assigned to a different package type. V2 
+                    commonemitter, PAGE1  (3.30, 3.90) 
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. R1 
+                    commonemitter, PAGE1  (3.30, 3.30) 
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. R2 
+                    commonemitter, PAGE1  (4.85, 2.30) 
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. V2 
+                    commonemitter, PAGE1  (3.30, 3.90) 
+
+Report for Duplicate References
+ERROR(ORCAP-1631): Duplicate reference R1 
+                    commonemitter, PAGE1  (3.30, 3.30) 
+ERROR(ORCAP-1631): Duplicate reference V1 
+                    commonemitter, PAGE1  (5.30, 3.20) 
+ERROR(ORCAP-1631): Duplicate reference R2 
+                    commonemitter, PAGE1  (4.85, 2.30) 
+ERROR(ORCAP-1631): Duplicate reference V2 
+                    commonemitter, PAGE1  (3.30, 3.90) 
+ERROR(ORCAP-1631): Duplicate reference Q1 
+                    commonemitter, PAGE1  (4.40, 2.80) 
+
+--------------------------------------------------
+Checking Schematic: Emitterfollower
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. R4 
+                    Emitterfollower, PAGE1  (4.50, 3.30) 
+
+Report for Duplicate References
+ERROR(ORCAP-1631): Duplicate reference V6 
+                    Emitterfollower, PAGE1  (3.30, 3.30) 
+ERROR(ORCAP-1631): Duplicate reference Q1 
+                    Emitterfollower, PAGE1  (4.50, 2.40) 
+ERROR(ORCAP-1631): Duplicate reference R4 
+                    Emitterfollower, PAGE1  (4.50, 3.30) 
+ERROR(ORCAP-1631): Duplicate reference V4 
+                    Emitterfollower, PAGE1  (5.60, 2.90) 
+
+--------------------------------------------------
+Checking Schematic: commonbase
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+ERROR(ORCAP-1621): This reference has already been assigned to a different package type. V2 
+                    commonbase, PAGE1  (4.00, 3.60) 
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. R2 
+                    commonbase, PAGE1  (6.00, 2.90) 
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. V2 
+                    commonbase, PAGE1  (4.00, 3.60) 
+ERROR(ORCAP-1605): Other parts in this package have different values or PCB footprints. R1 
+                    commonbase, PAGE1  (3.50, 3.00) 
+
+Report for Duplicate References
+ERROR(ORCAP-1631): Duplicate reference R2 
+                    commonbase, PAGE1  (6.00, 2.90) 
+ERROR(ORCAP-1631): Duplicate reference V2 
+                    commonbase, PAGE1  (4.00, 3.60) 
+ERROR(ORCAP-1631): Duplicate reference Q1 
+                    commonbase, PAGE1  (4.70, 2.60) 
+ERROR(ORCAP-1631): Duplicate reference R1 
+                    commonbase, PAGE1  (3.50, 3.00) 
+ERROR(ORCAP-1631): Duplicate reference V1 
+                    commonbase, PAGE1  (5.40, 3.60) 
+
+--------------------------------------------------
+Checking Entire Design: BJT 
+--------------------------------------------------
+
+Checking Power Pin Visibility  
+
+Checking Normal Convert View Sync  
+INFO(ORCAP-36105): Checking Missing Pin Numbers  
+
+Checking Device with Zero pins  
+INFO(ORCAP-36101): Checking Missing PCB Footprint Property  
+#1 ERROR(ORCAP-36071): Illegal character "Forward Slash(/)" found in "PCB Footprint" property for component instance R2: switch, PAGE1 (4.90, 1.90) .
+#2 ERROR(ORCAP-36071): Illegal character "Forward Slash(/)" found in "PCB Footprint" property for component instance R1: switch, PAGE1 (3.10, 2.98) .
+
+Checking Name Property for Hierarchical Instances  
+
+INFO(ORCAP-2211): Check High Speed Properties Syntax
+
+INFO(ORCAP-2212): Check Power Ground Mismatch
+
+Reporting Unused Refdes in multiple part packages
+Part	                       Quantity	                       Reference
+-----------------------------------------------------------------------------------------
